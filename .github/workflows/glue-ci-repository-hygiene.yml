@@ -3,7 +3,7 @@ name: Glue CI repository hygiene
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
